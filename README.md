@@ -2,8 +2,6 @@
 
 Submit your website to **237 free listing sites** — directories, launch sites, communities, marketplaces and citations — with an AI agent doing the form-filling, one site at a time.
 
-Source list: [alvinunreal/awesome-submitlist](https://github.com/alvinunreal/awesome-submitlist) (synced 2026-11-30, 3,519 destinations total). This repo keeps **only the 237 entries marked `pricing: free`** in its data file. 47 were paid, 3,235 had unknown pricing — those are not in this repo.
-
 ## What's in here
 
 | File | What it is |
